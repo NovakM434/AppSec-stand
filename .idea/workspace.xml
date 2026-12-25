@@ -1,7 +1,154 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="455a7edd-52a1-4cd1-bc5e-eff9188b7af7" name="Changes" comment="" />
+    <list default="true" id="455a7edd-52a1-4cd1-bc5e-eff9188b7af7" name="Changes" comment="firsf commit">
+      <change beforePath="$PROJECT_DIR$/security-labs/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/app.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/lab.db" beforeDir="false" afterPath="$PROJECT_DIR$/lab.db" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_access/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_access/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_access/safe.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_access/safe.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_access/templates/safe/admin_panel.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_access/templates/safe/admin_panel.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_access/templates/safe/mass_assign.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_access/templates/safe/mass_assign.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_access/templates/safe/method_bypass.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_access/templates/safe/method_bypass.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_access/templates/safe/role_param.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_access/templates/safe/role_param.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_access/templates/safe/url_bypass.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_access/templates/safe/url_bypass.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_access/templates/vulnerable/admin_panel.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_access/templates/vulnerable/admin_panel.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_access/templates/vulnerable/mass_assign.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_access/templates/vulnerable/mass_assign.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_access/templates/vulnerable/method_bypass.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_access/templates/vulnerable/method_bypass.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_access/templates/vulnerable/role_param.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_access/templates/vulnerable/role_param.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_access/templates/vulnerable/url_bypass.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_access/templates/vulnerable/url_bypass.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_access/vulnerable.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_access/vulnerable.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_idor/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_idor/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_idor/common.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_idor/common.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_idor/safe.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_idor/safe.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_idor/templates/safe/delete_order.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_idor/templates/safe/delete_order.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_idor/templates/safe/invoice.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_idor/templates/safe/invoice.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_idor/templates/safe/order.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_idor/templates/safe/order.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_idor/templates/safe/profile.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_idor/templates/safe/profile.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_idor/templates/safe/update_email.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_idor/templates/safe/update_email.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_idor/templates/vulnerable/delete_order.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_idor/templates/vulnerable/delete_order.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_idor/templates/vulnerable/invoice.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_idor/templates/vulnerable/invoice.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_idor/templates/vulnerable/order.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_idor/templates/vulnerable/order.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_idor/templates/vulnerable/profile.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_idor/templates/vulnerable/profile.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_idor/templates/vulnerable/update_email.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_idor/templates/vulnerable/update_email.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_idor/vulnerable.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_idor/vulnerable.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_path/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_path/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_path/safe.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_path/safe.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_path/templates/safe/absolute.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_path/templates/safe/absolute.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_path/templates/safe/encoded.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_path/templates/safe/encoded.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_path/templates/safe/simple.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_path/templates/safe/simple.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_path/templates/safe/strip_bypass.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_path/templates/safe/strip_bypass.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_path/templates/vulnerable/absolute.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_path/templates/vulnerable/absolute.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_path/templates/vulnerable/encoded.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_path/templates/vulnerable/encoded.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_path/templates/vulnerable/simple.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_path/templates/vulnerable/simple.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_path/templates/vulnerable/strip_bypass.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_path/templates/vulnerable/strip_bypass.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a01_path/vulnerable.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a01_path/vulnerable.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a02_config/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a02_config/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a02_config/common.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a02_config/common.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a02_config/safe.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a02_config/safe.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a02_config/templates/safe/debug.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a02_config/templates/safe/debug.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a02_config/templates/safe/default_creds.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a02_config/templates/safe/default_creds.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a02_config/templates/safe/dir_listing.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a02_config/templates/safe/dir_listing.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a02_config/templates/safe/headers.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a02_config/templates/safe/headers.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a02_config/templates/safe/sensitive_files.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a02_config/templates/safe/sensitive_files.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a02_config/templates/vulnerable/debug.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a02_config/templates/vulnerable/debug.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a02_config/templates/vulnerable/default_creds.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a02_config/templates/vulnerable/default_creds.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a02_config/templates/vulnerable/dir_listing.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a02_config/templates/vulnerable/dir_listing.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a02_config/templates/vulnerable/headers.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a02_config/templates/vulnerable/headers.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a02_config/templates/vulnerable/sensitive_files.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a02_config/templates/vulnerable/sensitive_files.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a02_config/vulnerable.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a02_config/vulnerable.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a02_integrations/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a02_integrations/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a02_integrations/common.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a02_integrations/common.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a02_integrations/safe.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a02_integrations/safe.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a02_integrations/templates/safe/cors_null.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a02_integrations/templates/safe/cors_null.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a02_integrations/templates/safe/cors_reflect.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a02_integrations/templates/safe/cors_reflect.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a02_integrations/templates/safe/xxe_file.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a02_integrations/templates/safe/xxe_file.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a02_integrations/templates/safe/xxe_ssrf.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a02_integrations/templates/safe/xxe_ssrf.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a02_integrations/templates/vulnerable/cors_null.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a02_integrations/templates/vulnerable/cors_null.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a02_integrations/templates/vulnerable/cors_reflect.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a02_integrations/templates/vulnerable/cors_reflect.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a02_integrations/templates/vulnerable/xxe_file.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a02_integrations/templates/vulnerable/xxe_file.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a02_integrations/templates/vulnerable/xxe_ssrf.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a02_integrations/templates/vulnerable/xxe_ssrf.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a02_integrations/vulnerable.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a02_integrations/vulnerable.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a04/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a04/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a04/common.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a04/common.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a04/safe.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a04/safe.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a04/templates/safe/cookie.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a04/templates/safe/cookie.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a04/templates/safe/jwt.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a04/templates/safe/jwt.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a04/templates/safe/reset_token.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a04/templates/safe/reset_token.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a04/templates/safe/weak_crypto.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a04/templates/safe/weak_crypto.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a04/templates/safe/weak_hash.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a04/templates/safe/weak_hash.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a04/templates/vulnerable/cookie.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a04/templates/vulnerable/cookie.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a04/templates/vulnerable/jwt.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a04/templates/vulnerable/jwt.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a04/templates/vulnerable/reset_token.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a04/templates/vulnerable/reset_token.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a04/templates/vulnerable/weak_crypto.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a04/templates/vulnerable/weak_crypto.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a04/templates/vulnerable/weak_hash.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a04/templates/vulnerable/weak_hash.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/a04/vulnerable.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/a04/vulnerable.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/sqli/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/sqli/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/sqli/common.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/sqli/common.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/sqli/safe.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/sqli/safe.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/sqli/templates/safe/blind.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/sqli/templates/safe/blind.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/sqli/templates/safe/login.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/sqli/templates/safe/login.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/sqli/templates/safe/order_by.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/sqli/templates/safe/order_by.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/sqli/templates/safe/search.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/sqli/templates/safe/search.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/sqli/templates/safe/union.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/sqli/templates/safe/union.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/sqli/templates/vulnerable/blind.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/sqli/templates/vulnerable/blind.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/sqli/templates/vulnerable/login.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/sqli/templates/vulnerable/login.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/sqli/templates/vulnerable/order_by.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/sqli/templates/vulnerable/order_by.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/sqli/templates/vulnerable/search.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/sqli/templates/vulnerable/search.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/sqli/templates/vulnerable/union.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/sqli/templates/vulnerable/union.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/sqli/vulnerable.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/sqli/vulnerable.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_dom/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_dom/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_dom/safe.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_dom/safe.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_dom/templates/safe/document_write.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_dom/templates/safe/document_write.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_dom/templates/safe/eval_hash.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_dom/templates/safe/eval_hash.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_dom/templates/safe/hash_innerhtml.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_dom/templates/safe/hash_innerhtml.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_dom/templates/safe/open_redirect.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_dom/templates/safe/open_redirect.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_dom/templates/safe/postmessage.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_dom/templates/safe/postmessage.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_dom/templates/vulnerable/document_write.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_dom/templates/vulnerable/document_write.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_dom/templates/vulnerable/eval_hash.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_dom/templates/vulnerable/eval_hash.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_dom/templates/vulnerable/hash_innerhtml.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_dom/templates/vulnerable/hash_innerhtml.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_dom/templates/vulnerable/open_redirect.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_dom/templates/vulnerable/open_redirect.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_dom/templates/vulnerable/postmessage.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_dom/templates/vulnerable/postmessage.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_dom/vulnerable.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_dom/vulnerable.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_reflected/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_reflected/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_reflected/safe.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_reflected/safe.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_reflected/templates/safe/attribute.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_reflected/templates/safe/attribute.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_reflected/templates/safe/blacklist.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_reflected/templates/safe/blacklist.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_reflected/templates/safe/href.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_reflected/templates/safe/href.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_reflected/templates/safe/html_body.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_reflected/templates/safe/html_body.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_reflected/templates/safe/js_string.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_reflected/templates/safe/js_string.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_reflected/templates/vulnerable/attribute.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_reflected/templates/vulnerable/attribute.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_reflected/templates/vulnerable/blacklist.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_reflected/templates/vulnerable/blacklist.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_reflected/templates/vulnerable/href.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_reflected/templates/vulnerable/href.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_reflected/templates/vulnerable/html_body.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_reflected/templates/vulnerable/html_body.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_reflected/templates/vulnerable/js_string.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_reflected/templates/vulnerable/js_string.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_reflected/vulnerable.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_reflected/vulnerable.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_stored/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_stored/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_stored/safe.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_stored/safe.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_stored/templates/safe/avatar.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_stored/templates/safe/avatar.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_stored/templates/safe/comment.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_stored/templates/safe/comment.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_stored/templates/safe/json_script.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_stored/templates/safe/json_script.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_stored/templates/safe/rich_text.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_stored/templates/safe/rich_text.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_stored/templates/safe/username.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_stored/templates/safe/username.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_stored/templates/vulnerable/avatar.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_stored/templates/vulnerable/avatar.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_stored/templates/vulnerable/comment.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_stored/templates/vulnerable/comment.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_stored/templates/vulnerable/json_script.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_stored/templates/vulnerable/json_script.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_stored/templates/vulnerable/rich_text.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_stored/templates/vulnerable/rich_text.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_stored/templates/vulnerable/username.html" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_stored/templates/vulnerable/username.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/labs/xss_stored/vulnerable.py" beforeDir="false" afterPath="$PROJECT_DIR$/labs/xss_stored/vulnerable.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/state.py" beforeDir="false" afterPath="$PROJECT_DIR$/state.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/static/app.js" beforeDir="false" afterPath="$PROJECT_DIR$/static/app.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/static/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/static/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/templates/base.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/base.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/templates/example.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/example.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/templates/group.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/group.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/templates/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/templates/lab.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/lab.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/templates/message.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/message.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/security-labs/viewutil.py" beforeDir="false" afterPath="$PROJECT_DIR$/viewutil.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -81,6 +228,19 @@
       <option name="presentableId" value="Default" />
       <updated>1797772294237</updated>
     </task>
+    <task id="LOCAL-00001" summary="firsf commit">
+      <option name="closed" value="true" />
+      <created>1798210941075</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1798210941075</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="firsf commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="firsf commit" />
   </component>
 </project>
