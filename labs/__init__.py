@@ -4,7 +4,7 @@ import importlib
 GROUPS = {
     "xss": ("XSS", ["xss_reflected", "xss_stored", "xss_dom"]),
     "sqli": ("SQL Injection", ["sqli"]),
-    "a01": ("A01 Broken Access Control", ["a01_idor", "a01_access", "a01_path"]),
+    "a01": ("A01 Broken Access Control", ["a01_idor", "a01_access", "a01_path", "csrf"]),
     "a02": ("A02 Security Misconfiguration", ["a02_config", "a02_integrations"]),
     "a04": ("A04 Cryptographic Failures", ["a04"]),
 }
