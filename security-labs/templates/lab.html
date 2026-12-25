@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% set title = L.info.title %}
+{% block content %}<p class="sub">{{ L.info.intro|safe }} · <a href="/g/{{ L.group }}">← к группе</a></p>
+<div class="grid">{% for e in L.examples %}<div class="card"><span class="num">{{ loop.index }}</span><h2>{{ e.title }}</h2><p>{{ e.desc }}</p><p class="muted">{{ e.ref }}</p>
+<div class="row"><a href="/{{ lab }}/{{ e.id }}"><span class="badge bad">Уязвимая</span></a><a href="/{{ lab }}/{{ e.id }}-safe"><span class="badge ok">Безопасная</span></a></div></div>{% endfor %}</div>
+{% endblock %}

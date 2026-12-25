@@ -1,0 +1,9 @@
+<div class="out"><button id="go" type="button">Продолжить</button>
+<script>
+document.getElementById("go").addEventListener("click", function () {
+  var next = new URLSearchParams(location.search).get("next") || "/";
+  var url = new URL(next, location.origin);
+  if (url.origin === location.origin) { location.href = url.href; }
+  else { alert("Внешний адрес заблокирован"); }
+});
+</script></div>

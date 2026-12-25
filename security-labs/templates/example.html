@@ -1,0 +1,30 @@
+{% extends "base.html" %}{% set title = e.title %}
+{% macro code(lines) %}<div class="code">{% for kind, text in lines %}<div class="ln {{ kind }}"><span class="sg">{{ '+' if kind == 'add' else '-' if kind == 'del' else ' ' }}</span>{{ text }}</div>{% endfor %}</div>{% endmacro %}
+{% macro plain(src) %}<div class="code">{% for line in src.splitlines() %}<div class="ln">{{ line }}</div>{% endfor %}</div>{% endmacro %}
+{% block content %}
+<p class="sub">{{ T.info.title }} · {{ e.desc }} <span class="muted">· {{ e.ref }}</span></p>
+<div class="seg"><a class="v {{ '' if safe else 'on' }}" href="/{{ lab }}/{{ e.id }}">Уязвимая</a><a class="s {{ 'on' if safe else '' }}" href="/{{ lab }}/{{ e.id }}-safe">Безопасная</a></div>
+<p class="muted"><a href="/{{ lab }}/">← к примерам темы</a></p>
+
+{% if e.payloads %}<div class="card"><h3>Payload-ы</h3>{% for p in e.payloads %}<div class="pl"><code>{{ p }}</code><button class="copy" type="button">Копировать</button></div>{% endfor %}</div>{% endif %}
+
+<div class="card"><h3>Запрос</h3><form method="{{ e.method }}" action="">
+{% for n, l, d in fields %}<label>{{ l }}<input name="{{ n }}" value="{{ vals.get(n, d) }}"></label>{% endfor %}
+<button>Отправить</button></form></div>
+
+<div class="card"><h3>Ответ</h3>{{ fragment|safe }}</div>
+
+{% if safe %}
+<div class="card"><h3>Что исправлено</h3><div class="fix">{{ e.fix }}</div>
+<h3>Бэкенд (vulnerable.py → safe.py)</h3>{{ code(backend_diff) }}
+<h3>Шаблон (vulnerable → safe)</h3>
+{% if template_diff %}{{ code(template_diff) }}{% else %}<p class="muted">Шаблон не менялся: вся защита реализована в бэкенде.</p>{% endif %}</div>
+{% if T.patterns %}<div class="card"><h3>Паттерны из кода</h3><dl>{% for n, d in T.patterns %}<dt>{{ n }}</dt><dd>{{ d }}</dd>{% endfor %}</dl></div>{% endif %}
+{% if T.snippets %}<div class="card"><h3>То же в других стеках</h3>{% for t, s in T.snippets %}<p><b>{{ t }}</b></p>{{ plain(s) }}{% endfor %}</div>{% endif %}
+{% else %}
+<div class="card"><details><summary>Показать уязвимый код</summary>
+<h3>Бэкенд (vulnerable.py)</h3>{{ plain(vuln_src) }}<h3>Шаблон</h3>{{ plain(vuln_tpl) }}</details>
+<p class="muted">Исправление и diff смотрите на вкладке «Безопасная».</p></div>
+{% endif %}
+{% if T.tips %}<div class="card"><h3>Советы</h3><ul class="tips">{% for t in T.tips %}<li>{{ t }}</li>{% endfor %}</ul></div>{% endif %}
+{% endblock %}

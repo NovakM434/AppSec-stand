@@ -1,0 +1,7 @@
+<div class="out"><button id="go" type="button">Продолжить</button>
+<script>
+document.getElementById("go").addEventListener("click", function () {
+  var next = new URLSearchParams(location.search).get("next") || "/";
+  location.href = next;
+});
+</script></div>

@@ -1,0 +1,7 @@
+<div class="out"><div id="o"></div>
+<script>
+var name = new URLSearchParams(location.search).get("name") || "";
+var h = document.createElement("h3");
+h.textContent = "Привет, " + name;
+document.getElementById("o").appendChild(h);
+</script></div>

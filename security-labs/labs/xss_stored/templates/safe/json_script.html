@@ -1,0 +1,5 @@
+<div class="out"><span id="bio"></span>
+<script>
+var bio = {{ bio|tojson }};
+document.getElementById("bio").textContent = "О себе: " + bio;
+</script></div>

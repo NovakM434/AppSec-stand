@@ -1,0 +1,10 @@
+<div class="out"><input id="msg" placeholder="сообщение"> <button id="send" type="button">Отправить себе postMessage</button><div id="o"></div>
+<script>
+window.addEventListener("message", function (e) {
+  if (e.origin !== location.origin) { return; }
+  document.getElementById("o").textContent = e.data;
+});
+document.getElementById("send").addEventListener("click", function () {
+  window.postMessage(document.getElementById("msg").value, location.origin);
+});
+</script></div>

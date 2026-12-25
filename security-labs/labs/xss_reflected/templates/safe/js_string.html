@@ -1,0 +1,5 @@
+<div class="out"><span id="hello"></span>
+<script>
+var user = {{ name|tojson }};
+document.getElementById("hello").textContent = "Привет, " + user;
+</script></div>

@@ -1,0 +1,5 @@
+<div class="out"><p>Данные из location.hash вставляются через textContent.</p><div id="o"></div>
+<script>
+function r() { document.getElementById("o").textContent = decodeURIComponent(location.hash.slice(1)); }
+r(); window.addEventListener("hashchange", r);
+</script></div>

@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% set title = "Security Labs" %}
+{% block content %}<p class="sub">Учебные лабы по веб-безопасности (OWASP Top 10:2025). В каждом примере есть уязвимая версия, безопасная версия, diff исправления, паттерны и советы.</p>
+<div class="grid">{% for slug, g in groups.items() %}<div class="card"><h2>{{ g[0] }}</h2>
+<p class="muted">{% for k in g[1] %}{{ labs[k].info.title }} ({{ labs[k].examples|length }}){% if not loop.last %}, {% endif %}{% endfor %}</p>
+<div class="row"><a href="/g/{{ slug }}">Открыть →</a></div></div>{% endfor %}</div>
+{% endblock %}

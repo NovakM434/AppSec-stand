@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% set title = g[0] %}
+{% block content %}{% for k in g[1] %}{% set L = labs[k] %}
+<h2 style="margin-top:1.4em">{{ L.info.title }}</h2><p class="sub">{{ L.info.intro|safe }}</p>
+<div class="grid">{% for e in L.examples %}<div class="card"><span class="num">{{ loop.index }}</span><h2>{{ e.title }}</h2><p>{{ e.desc }}</p><p class="muted">{{ e.ref }}</p>
+<div class="row"><a href="/{{ k }}/{{ e.id }}"><span class="badge bad">Уязвимая</span></a><a href="/{{ k }}/{{ e.id }}-safe"><span class="badge ok">Безопасная</span></a></div></div>{% endfor %}</div>
+{% endfor %}{% endblock %}

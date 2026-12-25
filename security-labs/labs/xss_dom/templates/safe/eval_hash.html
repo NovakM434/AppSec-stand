@@ -1,0 +1,6 @@
+<div class="out"><p>Тема из хэша: light или dark.</p><p id="o"></p>
+<script>
+var raw = decodeURIComponent(location.hash.slice(1)) || "light";
+var theme = ["light", "dark"].includes(raw) ? raw : "light";
+document.getElementById("o").textContent = "Тема: " + theme;
+</script></div>

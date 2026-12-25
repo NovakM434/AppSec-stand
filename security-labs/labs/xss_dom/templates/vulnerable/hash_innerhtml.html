@@ -1,0 +1,5 @@
+<div class="out"><p>Данные из location.hash вставляются через innerHTML.</p><div id="o"></div>
+<script>
+function r() { document.getElementById("o").innerHTML = decodeURIComponent(location.hash.slice(1)); }
+r(); window.addEventListener("hashchange", r);
+</script></div>
